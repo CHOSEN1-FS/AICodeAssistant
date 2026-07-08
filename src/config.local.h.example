@@ -1,0 +1,15 @@
+// 本地开发配置（可选）
+// 使用方法：
+//   1. 复制本文件为 config.local.h（与本文同级目录）
+//   2. 填入你的 API Key
+//   3. config.local.h 已被 .gitignore 忽略，不会上传到 GitHub
+//
+// 也可跳过此文件，在程序内 工具 → 设置 中填写 Key（会保存到本地数据库，重建后仍有效）
+
+#ifndef CONFIG_LOCAL_H
+#define CONFIG_LOCAL_H
+
+#define DEFAULT_API_KEY ""
+#define DEFAULT_EMBEDDING_API_KEY ""
+
+#endif // CONFIG_LOCAL_H

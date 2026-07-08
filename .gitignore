@@ -1,0 +1,58 @@
+# Build outputs
+build/
+debug/
+release/
+*.exe
+*.o
+*.obj
+*.dll
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# qmake / CMake
+Makefile*
+*.pro.user
+*.pro.user.*
+.qmake.stash
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.cmake
+
+# Qt Creator
+.qtcreator/
+*.autosave
+
+# IDE
+.vscode/
+.idea/
+*.user
+*.cbp
+*.layout
+*.depend
+
+# clangd
+.qtc_clangd/
+compile_commands.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local data (do not commit user databases)
+*.db
+*.db-shm
+*.db-wal
+
+# Legacy OpenSSL bundle (optional local dependency)
+openssl-*/
+*.zip
+
+# Secrets — never commit real keys
+.env
+.env.*
+secrets.json
+src/config.local.h
